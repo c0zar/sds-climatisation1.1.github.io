@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | SDS Climatisation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-area">
+                <img src="logo1.png" alt="SDS Climatisation" class="site-logo">
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Accueil</a>
+                <a href="prestations.html" class="nav-link" data-i18n="nav_services">Prestations</a>
+                <a href="a-propos.html" class="nav-link" data-i18n="nav_about">À Propos</a>
+                <a href="contact.html" class="nav-link active" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <!-- Remplacer le bloc de langue d'origine par celui-ci juste après la fin de </nav> -->
+<div class="header-right-actions">
+    <div class="lang-selector">
+        <button class="lang-btn" id="langBtn">
+            <i class="fa-solid fa-globe"></i> <span id="currentLang">FR</span> <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <span class="lang-option" data-lang="fr">Français</span>
+            <span class="lang-option" data-lang="en">English</span>
+            <span class="lang-option" data-lang="ru">Русский</span>
+        </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+</div>
+        </div>
+    </header>
+
+    <section class="page-title-section">
+        <div class="container">
+            <h1 data-i18n="contact_main_title">Contactez-nous</h1>
+            <p data-i18n="contact_main_subtitle">Une question ? Un projet de climatisation ? Demandez votre devis gratuit dès aujourd'hui.</p>
+        </div>
+    </section>
+
+    <section class="contact-main-section container">
+        <div class="contact-grid-layout">
+            
+            <div class="contact-info-sidebar">
+                <h3 data-i18n="contact_form_title">Nos coordonnées</h3>
+                <p class="sidebar-intro" data-i18n="contact_main_subtitle">We respond to your requests promptly.</p>
+                
+                <div class="info-card-list">
+                    <div class="info-item-card">
+                        <div class="icon-wrapper"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-details">
+                            <span class="info-label" data-i18n="contact_card_phone">Téléphone</span>
+                            <a href="tel:0780189409" class="info-value">07 80 18 94 09</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item-card">
+                        <div class="icon-wrapper"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-details">
+                            <span class="info-label" data-i18n="contact_card_email">Adresse Email</span>
+                            <a href="mailto:sdsclimatisation@gmail.com" class="info-value">sdsclimatisation@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item-card">
+                        <div class="icon-wrapper"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-details">
+                            <span class="info-label" data-i18n="contact_card_seat">Siège Social</span>
+                            <p class="info-value">9B RUE DE LA JUSTICE<br>94190 VILLENEUVE-SAINT-GEORGES</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item-card">
+                        <div class="icon-wrapper"><i class="fa-solid fa-clock"></i></div>
+                        <div class="info-details">
+                            <span class="info-label" data-i18n="contact_card_hours">Horaires d'intervention</span>
+                            <p class="info-value" data-i18n="contact_value_hours">Lundi - Samedi : 8h00 - 19h00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form action="https://formspree.io/f/xvzyjjlq" method="POST" class="modern-form">
+                    
+                    <div class="form-row-two-col">
+                        <div class="form-group">
+                            <label for="name" data-i18n="contact_label_name">Nom / Prénom</label>
+                            <input type="text" name="name" id="name" required data-i18n="contact_placeholder_name" placeholder="Ex: Jean Dupont">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-i18n="contact_label_phone">Téléphone</label>
+                            <input type="tel" name="phone" id="phone" required data-i18n="contact_placeholder_phone" placeholder="Ex: 06 00 00 00 00">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" data-i18n="contact_card_email">Adresse Email</label>
+                        <input type="email" name="_replyto" id="email" required placeholder="Ex: jean.dupont@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="type" data-i18n="contact_label_type">Type de prestation demandée</label>
+                        <select name="project_type" id="type">
+                            <option value="installation" data-i18n="contact_opt_install">Installation complète (Split / Multi-split)</option>
+                            <option value="depannage" data-i18n="contact_opt_repair">Dépannage / Panne sur un équipement</option>
+                            <option value="maintenance" data-i18n="contact_opt_maint">Entretien périodique / Nettoyage</option>
+                            <option value="autre" data-i18n="contact_opt_other">Autre demande</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" data-i18n="contact_label_msg">Détails de votre projet</label>
+                        <textarea name="message" id="message" rows="6" required data-i18n="contact_placeholder_msg" placeholder="Décrivez votre besoin..."></textarea>
+                    </div>
+
+                    <input type="text" name="_gotcha" style="display:none">
+
+                    <button type="submit" class="btn btn-primary w-100" data-i18n="contact_btn_send">Envoyer ma demande</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="fat-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <img src="logo1.png" alt="SDS Logo" class="footer-logo">
+                <p data-i18n="footer_brand_desc">Entreprise individuelle spécialisée dans les travaux d'installation d'équipements thermiques et de climatisation.</p>
+                <p class="siren-info"><strong>SIREN :</strong> 105 212 310</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Navigation</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="prestations.html" data-i18n="nav_services">Prestations</a></li>
+                    <li><a href="a-propos.html" data-i18n="nav_about">À Propos</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_services_title">Prestations</h4>
+                <ul>
+                    <li data-i18n="service_1">Installation Split & Multi-split</li>
+                    <li data-i18n="service_2">Dépannage & Maintenance rapide</li>
+                    <li data-i18n="service_3">Systèmes Thermiques Résidentiels</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contact_title">Contact & Siège</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 9B RUE DE LA JUSTICE<br>94190 VILLENEUVE-SAINT-GEORGES</p>
+                <p><i class="fa-solid fa-phone"></i> 07 80 18 94 09</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SDS CLIMATISATION. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDS Climatisation | Installation & Maintenance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-area">
+                <img src="logo1.png" alt="SDS Climatisation Logo" class="site-logo">
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active" data-i18n="nav_home">Accueil</a>
+                <a href="prestations.html" class="nav-link" data-i18n="nav_services">Prestations</a>
+                <a href="a-propos.html" class="nav-link" data-i18n="nav_about">À Propos</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a>
+            </nav>
+
+            <!-- Remplacer le bloc de langue d'origine par celui-ci juste après la fin de </nav> -->
+<div class="header-right-actions">
+    <div class="lang-selector">
+        <button class="lang-btn" id="langBtn">
+            <i class="fa-solid fa-globe"></i> <span id="currentLang">FR</span> <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <span class="lang-option" data-lang="fr">Français</span>
+            <span class="lang-option" data-lang="en">English</span>
+            <span class="lang-option" data-lang="ru">Русский</span>
+        </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+</div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge" data-i18n="hero_badge">Expert Confort Thermique</span>
+                <h1 data-i18n="hero_title">Le climat parfait, géré par des professionnels.</h1>
+                <p data-i18n="hero_desc">Installation, maintenance et dépannage de vos systèmes de climatisation et pompes à chaleur par SDS Climatisation à Villeneuve-Saint-Georges.</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn btn-primary" data-i18n="btn_quote">Demander un devis</a>
+                    <a href="prestations.html" class="btn btn-secondary" data-i18n="btn_discover">Nos services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="clim1.jpg" alt="Installation Climatisation Moderne">
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section container">
+        <div class="reviews-header">
+            <div>
+                <h2 data-i18n="reviews_title">Ce que nos clients disent</h2>
+                <p data-i18n="reviews_count">Avis de nos clients</p>
+            </div>
+            <div class="google-rating-global">
+                <span class="rating-num">5.0</span>
+                <div class="stars" id="googleStars"></div>
+            </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsContainer"></div>
+
+        <div class="add-review-trigger">
+            <button id="openReviewBtn" class="btn btn-secondary"><i class="fa-solid fa-pen"></i> Laisser un avis</button>
+        </div>
+
+        <div id="reviewFormContainer" class="review-form-container hidden">
+            <h3 class="form-title">Votre avis compte pour nous</h3>
+            <form id="addReviewForm">
+                <div class="form-group">
+                    <label for="revName">Nom / Prénom ou Entreprise :</label>
+                    <input type="text" id="revName" required placeholder="Ex: Jean Dupont">
+                </div>
+                
+                <div class="form-group">
+                    <label>Votre note :</label>
+                    <div class="rating-input-stars">
+                        <input type="radio" id="star5" name="revRating" value="5" checked><label for="star5"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star4" name="revRating" value="4"><label for="star4"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star3" name="revRating" value="3"><label for="star3"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star2" name="revRating" value="2"><label for="star2"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star1" name="revRating" value="1"><label for="star1"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="revComment">Votre commentaire :</label>
+                    <textarea id="revComment" rows="4" required placeholder="Partagez votre expérience avec SDS Climatisation..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="submitReviewBtn">Envoyer l'avis</button>
+                <button type="button" id="cancelReviewBtn" class="btn-link">Annuler</button>
+            </form>
+            <div id="formMessage" class="form-message hidden"></div>
+        </div>
+    </section>
+
+    <footer class="fat-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <img src="logo1.png" alt="SDS Logo" class="footer-logo">
+                <p data-i18n="footer_brand_desc">Entreprise individuelle spécialisée dans les travaux d'installation d'équipements thermiques et de climatisation.</p>
+                <p class="siren-info"><strong>SIREN :</strong> 105 212 310</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Navigation</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="prestations.html" data-i18n="nav_services">Prestations</a></li>
+                    <li><a href="a-propos.html" data-i18n="nav_about">À Propos</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_services_title">Prestations</h4>
+                <ul>
+                    <li data-i18n="service_1">Installation Split & Multi-split</li>
+                    <li data-i18n="service_2">Dépannage & Maintenance rapide</li>
+                    <li data-i18n="service_3">Systèmes Thermiques Résidentiels</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contact_title">Contact & Siège</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 9B RUE DE LA JUSTICE<br>94190 VILLENEUVE-SAINT-GEORGES</p>
+                <p><i class="fa-solid fa-phone"></i> 07 80 18 94 09</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SDS CLIMATISATION. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="reviews.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

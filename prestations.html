@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Prestations | SDS Climatisation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-area">
+                <img src="logo1.png" alt="SDS Climatisation" class="site-logo">
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Accueil</a>
+                <a href="prestations.html" class="nav-link active" data-i18n="nav_services">Prestations</a>
+                <a href="a-propos.html" class="nav-link" data-i18n="nav_about">À Propos</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <!-- Remplacer le bloc de langue d'origine par celui-ci juste après la fin de </nav> -->
+<div class="header-right-actions">
+    <div class="lang-selector">
+        <button class="lang-btn" id="langBtn">
+            <i class="fa-solid fa-globe"></i> <span id="currentLang">FR</span> <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <span class="lang-option" data-lang="fr">Français</span>
+            <span class="lang-option" data-lang="en">English</span>
+            <span class="lang-option" data-lang="ru">Русский</span>
+        </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+</div>
+        </div>
+    </header>
+
+    <!-- Header de Page Épuré -->
+    <section class="page-title-section">
+        <div class="container">
+            <h1 data-i18n="services_main_title">Nos Prestations & Expertises</h1>
+            <p data-i18n="services_main_subtitle">Des solutions thermiques performantes, durables et adaptées à vos besoins.</p>
+        </div>
+    </section>
+
+    <!-- Section Grille des Services -->
+    <section class="services-detail-section container">
+        <div class="services-large-grid">
+            
+            <!-- Service 1 -->
+            <div class="service-detail-card">
+                <div class="service-img-wrapper">
+                    <img src="insta.png" alt="Installation Climatisation Split">
+                </div>
+                <div class="service-detail-content">
+                    <div class="service-icon-box"><i class="fa-solid fa-snowflake"></i></div>
+                    <h3 data-i18n="service_split_title">Installation Split & Multi-split</h3>
+                    <p data-i18n="service_split_desc">Idéal pour climatiser ou chauffer une ou plusieurs pièces de votre habitation. Nous sélectionnons les meilleurs équipements (Daïkin, Mitsubishi) pour vous garantir des performances énergétiques optimales et un confort acoustique exceptionnel.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_mono">Mono-split et Multi-split</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_eco">Haute performance énergétique (A+++)</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_discreet">Intégration esthétique et discrète</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-detail-card reverse">
+                <div class="service-detail-content">
+                    <div class="service-icon-box"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3 data-i18n="service_maint_title">Dépannage & Maintenance Rapide</h3>
+                    <p data-i18n="service_maint_desc">Un problème avec votre climatisation ? Nos techniciens interviennent en urgence pour diagnostiquer les pannes, remplacer les pièces défectueuses et assurer le nettoyage complet de vos filtres pour préserver la qualité de votre air.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_diag">Diagnostic précis de panne</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_clean">Nettoyage et désinfection des filtres</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_parts">Remplacement de pièces d'origine</span></li>
+                    </ul>
+                </div>
+                <div class="service-img-wrapper">
+                    <img src="depa.png" alt="Dépannage Climatisation">
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-detail-card">
+                <div class="service-img-wrapper">
+                    <img src="gaz.png" alt="Recharge de fluide frigorigène">
+                </div>
+                <div class="service-detail-content">
+                    <div class="service-icon-box"><i class="fa-solid fa-gauge-high"></i></div>
+                    <h3 data-i18n="service_gas_title">Recharge de Gaz & Fluide</h3>
+                    <p data-i18n="service_gas_desc">Votre climatisation ne fait plus de froid ? Une baisse d'efficacité est souvent signe d'une baisse de fluide. Nous intervenons pour localiser d'éventuelles micro-fuites, effectuer le tirage au vide et réaliser la recharge précise en fluide frigorigène (R32 / R410A).</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_leak">Détection et réparation de fuites</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_vacuum">Tirage au vide et contrôle de pression</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="service_feature_certified">Fluides certifiés et éco-responsables</span></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Fat Footer -->
+    <footer class="fat-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <img src="logo1.png" alt="SDS Logo" class="footer-logo">
+                <p data-i18n="footer_brand_desc">Entreprise individuelle spécialisée dans les travaux d'installation d'équipements thermiques et de climatisation.</p>
+                <p class="siren-info"><strong>SIREN :</strong> 105 212 310</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Navigation</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="prestations.html" data-i18n="nav_services">Prestations</a></li>
+                    <li><a href="a-propos.html" data-i18n="nav_about">À Propos</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_services_title">Prestations</h4>
+                <ul>
+                    <li data-i18n="service_1">Installation Split & Multi-split</li>
+                    <li data-i18n="service_2">Dépannage & Maintenance rapide</li>
+                    <li data-i18n="service_3">Systèmes Thermiques Résidentiels</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contact_title">Contact & Siège</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 9B RUE DE LA JUSTICE<br>94190 VILLENEUVE-SAINT-GEORGES</p>
+                <p><i class="fa-solid fa-phone"></i> 07 80 18 94 09</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SDS CLIMATISATION. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="lang.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

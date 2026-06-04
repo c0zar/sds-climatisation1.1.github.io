@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos | SDS Climatisation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-area">
+                <img src="logo1.png" alt="SDS Climatisation" class="site-logo">
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Accueil</a>
+                <a href="prestations.html" class="nav-link" data-i18n="nav_services">Prestations</a>
+                <a href="a-propos.html" class="nav-link active" data-i18n="nav_about">À Propos</a>
+                <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <!-- Remplacer le bloc de langue d'origine par celui-ci juste après la fin de </nav> -->
+<div class="header-right-actions">
+    <div class="lang-selector">
+        <button class="lang-btn" id="langBtn">
+            <i class="fa-solid fa-globe"></i> <span id="currentLang">FR</span> <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+            <span class="lang-option" data-lang="fr">Français</span>
+            <span class="lang-option" data-lang="en">English</span>
+            <span class="lang-option" data-lang="ru">Русский</span>
+        </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+</div>
+        </div>
+    </header>
+
+    <!-- Header de Page Épuré -->
+    <section class="page-title-section">
+        <div class="container">
+            <h1 data-i18n="about_main_title">À Propos de SDS Climatisation</h1>
+            <p data-i18n="about_main_subtitle">Votre partenaire de confiance pour un confort thermique optimal toute l'année.</p>
+        </div>
+    </section>
+
+    <!-- Section Présentation -->
+    <section class="about-section container">
+        <div class="about-grid">
+            <div class="about-text">
+    <span class="badge" data-i18n="about_history_title">Identité Corporative</span>
+    <h2 data-i18n="about_main_subtitle">Ingénierie climatique et optimisation des performances énergétiques</h2>
+    
+    <p data-i18n="about_history_desc1">
+        Basée à Villeneuve-Saint-Georges sous la direction opérationnelle de Sergo KULIEVI, <strong>SDS CLIMATISATION</strong> est une entité spécialisée dans l'ingénierie, le déploiement et la gestion technique de systèmes thermiques haut de gamme en Île-de-France. Partenaire stratégique des particuliers exigeants et des professionnels, notre entreprise conçoit des solutions sur mesure adaptées aux architectures modernes et aux contraintes thermiques complexes.
+    </p>
+    
+    <p data-i18n="about_history_desc2">
+        Notre expertise s’articule autour de l’intégration de technologies de pointe en matière de climatisation réversible, de pompes à chaleur et de traitement de l'air. En plaçant l'efficacité énergétique au cœur de notre cahier des charges, nous assurons une modélisation précise des flux thermiques afin de maximiser le coefficient de performance (COP) des installations tout en réduisant de manière significative leur empreinte carbone.
+    </p>
+
+    <p data-i18n="about_history_desc3">
+        La rigueur d’exécution, la transparence des processus d'audit et la continuité de service constituent les fondamentaux de notre charte qualité. En collaborant exclusivement avec les leaders mondiaux de l'industrie (Daikin, Mitsubishi Electric), SDS CLIMATISATION garantit à ses clients une fiabilité systémique, une valorisation durable de leur patrimoine immobilier et un confort thermique optimal en toutes saisons.
+    </p>
+</div>
+            <div class="about-legal-card">
+                <h4 data-i18n="legal_card_title"><i class="fa-solid fa-building-shield"></i> Informations Légales</h4>
+                <div class="legal-info-row">
+                    <span data-i18n="legal_label_name">Dénomination :</span>
+                    <strong>SDS CLIMATISATION / KULIEVI Sergo</strong>
+                </div>
+                <div class="legal-info-row">
+                    <span data-i18n="legal_label_ape">Code APE :</span>
+                    <strong data-i18n="legal_value_ape">43.22B (Travaux d'installation d'équipements thermiques et de climatisation)</strong>
+                </div>
+                <div class="legal-info-row">
+                    <span data-i18n="legal_label_siret">SIRET :</span>
+                    <strong>105 212 310 00012</strong>
+                </div>
+                <div class="legal-info-row">
+                    <span data-i18n="legal_label_seat">Siège Social :</span>
+                    <strong>9B RUE DE LA JUSTICE, 94190 VILLENEUVE-SAINT-GEORGES</strong>
+                </div>
+            </div>
+        </div>
+       <!-- Section Zones d'Intervention Complète Corrigée Mobile -->
+<section class="zones-intervention container" style="margin-top: 40px; margin-bottom: 40px; padding: 0 15px; box-sizing: border-box; width: 100%; max-width: 100%; overflow: hidden;">
+    <div class="about-legal-card" style="border-left: 4px solid var(--primary-color); background: var(--bg-white); padding: 20px; border-radius: var(--border-radius); box-shadow: var(--shadow-medium); box-sizing: border-box; width: 100%;">
+        <h4 style="margin-bottom: 24px; color: var(--secondary-color); font-size: 1.2rem;">
+            <i class="fa-solid fa-map-location-dot"></i> <span data-i18n="zones_title">Zones d'intervention</span>
+        </h4>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; width: 100%; box-sizing: border-box;">
+            <!-- Paris -->
+            <div style="background: var(--bg-light); padding: 16px; border-radius: 8px; border: 1px solid rgba(0,0,0,0.03); box-sizing: border-box;">
+                <strong style="color: var(--primary-color); display: block; margin-bottom: 8px; font-size: 15px;" data-i18n="zones_paris_title">Paris (75)</strong>
+                <p style="font-size: 13px; color: var(--text-color); font-weight: 600; margin-bottom: 4px;">75001 — 75020</p>
+                <p style="font-size: 12px; color: var(--text-light);" data-i18n="zones_paris_desc">Tous les arrondissements de la capitale.</p>
+            </div>
+            
+            <!-- Île-de-France -->
+            <div style="background: var(--bg-light); padding: 16px; border-radius: 8px; border: 1px solid rgba(0,0,0,0.03); box-sizing: border-box;">
+                <strong style="color: var(--primary-color); display: block; margin-bottom: 8px; font-size: 15px;" data-i18n="zones_idf_title">Île-de-France</strong>
+                <p style="font-size: 13px; color: var(--text-color); line-height: 1.6; word-break: break-all;">
+                    <strong>91:</strong> 91000 — 91860<br>
+                    <strong>92:</strong> 92000 — 92800<br>
+                    <strong>93:</strong> 93000 — 93800<br>
+                    <strong>94:</strong> 94000 — 94880<br>
+                    <strong>95:</strong> 95000 — 95880<br>
+                    <strong>77:</strong> 77000 — 77990<br>
+                    <strong>78:</strong> 78000 — 78990
+                </p>
+            </div>
+            
+            <!-- Hors Île-de-France -->
+            <div style="background: var(--bg-light); padding: 16px; border-radius: 8px; border: 1px solid rgba(0,0,0,0.03); box-sizing: border-box;">
+                <strong style="color: var(--primary-color); display: block; margin-bottom: 8px; font-size: 15px;" data-i18n="zones_hors_idf_title">Autour de l'Île-de-France</strong>
+                <p style="font-size: 13px; color: var(--text-color); line-height: 1.6;">
+                    <strong>02 (Aisne) :</strong> 02000 — 02960<br>
+                    <strong>28 (Eure) :</strong> 28000 — 28930<br>
+                    <strong>45 (Loiret) :</strong> 45000 — 45900<br>
+                    <strong>51 (Marne) :</strong> 51000 — 51800<br>
+                    <strong>60 (Oise) :</strong> 60000 — 60970
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Section Carte Visuelle de Couverture -->
+<div class="zones-map-container" style="margin-top: 32px; background: var(--bg-white); padding: 24px; border-radius: var(--border-radius); box-shadow: var(--shadow-medium); text-align: center;">
+    <h5 style="margin-bottom: 20px; color: var(--secondary-color); font-size: 1.1rem; font-weight: 600;" data-i18n="zones_map_title">
+        Aperçu Visuel de notre Zone de Couverture
+    </h5>
+    
+    <!-- Conteneur pour l'image -->
+    <div class="map-wrapper" style="max-width: 500px; margin: 0 auto; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+        <img src="carte.png" alt="Carte des zones d'intervention SDS CLIMATISATION" style="width: 100%; height: auto; display: block; object-fit: cover;">
+    </div>
+</div>
+    </section>
+
+    <!-- Fat Footer -->
+    <footer class="fat-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <img src="logo1.png" alt="SDS Logo" class="footer-logo">
+                <p data-i18n="footer_brand_desc">Entreprise individuelle spécialisée dans les travaux d'installation d'équipements thermiques et de climatisation.</p>
+                <p class="siren-info"><strong>SIREN :</strong> 105 212 310</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Navigation</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="prestations.html" data-i18n="nav_services">Prestations</a></li>
+                    <li><a href="a-propos.html" data-i18n="nav_about">À Propos</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_services_title">Prestations</h4>
+                <ul>
+                    <li data-i18n="service_1">Installation Split & Multi-split</li>
+                    <li data-i18n="service_2">Dépannage & Maintenance rapide</li>
+                    <li data-i18n="service_3">Systèmes Thermiques Résidentiels</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contact_title">Contact & Siège</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 9B RUE DE LA JUSTICE<br>94190 VILLENEUVE-SAINT-GEORGES</p>
+                <p><i class="fa-solid fa-phone"></i> 07 80 18 94 09</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SDS CLIMATISATION. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
